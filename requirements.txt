@@ -1,0 +1,17 @@
+# Requirements for JSON to Text Extractor
+# 
+# This project uses only Python standard library modules.
+# No external dependencies are required!
+#
+# The code works with Python 3.6+
+#
+# Standard library modules used:
+# - json (built-in)
+# - typing (built-in, Python 3.5+)
+# - pathlib (built-in, Python 3.4+)
+#
+# If you want to use this with LLMs, you may want to install:
+# openai>=1.0.0        # For OpenAI API integration
+# anthropic>=0.18.0    # For Anthropic Claude API integration
+#
+# Uncomment the lines above if you need LLM integration
